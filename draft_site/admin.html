@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ドラフト管理画面</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>ドラフト管理画面</h1>
+
+  <input type="password" id="adminPass" placeholder="パスワード">
+  <button id="loginBtn">ログイン</button>
+
+  <div id="adminPanel" style="display:none;">
+    <h2 id="roundInfo">現在：-巡目</h2>
+    <button id="lockRound">この巡を確定</button>
+    <button id="nextRound">次の巡へ進む</button>
+    <div id="lockedResults"></div>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+</body>
+</html>
